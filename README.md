@@ -39,6 +39,8 @@ AI agents in production can silently drain budgets through retry loops, model es
 
 *Prices as of March 2026. Check provider pages for current rates.*
 
+- **[AI API Gateway Rankings](https://github.com/lmdk321321/AI-API-Gateway-Rankings)** — Compare published input and output token rates across LLM API gateways.
+
 ## Observability & Monitoring
 
 - **[LangSmith](https://smith.langchain.com/)** — LangChain's observability platform with cost tracking
